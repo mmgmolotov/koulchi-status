@@ -1,41 +1,41 @@
 {
- "checked_at": "2026-12-08T08:39:05+00:00",
+ "checked_at": "2026-12-08T20:53:35+00:00",
  "components": [
   {
    "key": "api",
    "name": "App server (API)",
    "state": "up",
-   "ms": 198
+   "ms": 196
   },
   {
    "key": "login",
    "name": "Login",
    "state": "up",
-   "ms": 1007
+   "ms": 1051
   },
   {
    "key": "database",
    "name": "Database",
    "state": "up",
-   "ms": 1034
+   "ms": 887
   },
   {
    "key": "realtime",
    "name": "Chat & live updates",
    "state": "up",
-   "ms": 312
+   "ms": 118
   },
   {
    "key": "storage",
    "name": "Photos & documents",
    "state": "up",
-   "ms": 965
+   "ms": 671
   },
   {
    "key": "push",
    "name": "Push notifications",
    "state": "up",
-   "ms": 832
+   "ms": 728
   }
  ],
  "simulation": null
